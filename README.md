@@ -3,8 +3,8 @@ This project was originally developed as a group project using GitLab as part of
 
 ## My contributions: 
 
-- Worked on the layout, utilising resonsive design principles
-- Implemented consistent css styling across all pages, with divs, spans, etc.
+- Worked on the layout, utilizing responsive design principles
+- Implemented consistent CSS styling across all pages, with divs, spans, etc.
 
 ## Tech Stack:
 
